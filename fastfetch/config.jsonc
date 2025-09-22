@@ -1,0 +1,139 @@
+// ~/.config/fastfetch/config.jsonc
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.jsonc",
+  "logo": {
+    "source": "auto",
+    "padding": {
+      "right": 4
+    }
+  },
+  "modules": [
+    // --- Title ---
+    {
+      "type": "title",
+      "key": ""
+    },
+    {
+      "type": "break",
+      "char": "━"
+    },
+
+    // --- System Info (Green) ---
+    {
+      "type": "os",
+      "key": "╭─",
+      "keyColor": "green"
+    },
+    {
+      "type": "host",
+      "key": "├─",
+      "keyColor": "green"
+    },
+    {
+      "type": "kernel",
+      "key": "├─",
+      "keyColor": "green"
+    },
+    {
+      "type": "uptime",
+      "key": "╰─",
+      "keyColor": "green"
+    },
+    {
+      "type": "break"
+    },
+
+    // --- Software Info (Blue) ---
+    {
+      "type": "packages",
+      "key": "╭─",
+      "keyColor": "blue"
+    },
+    {
+      "type": "shell",
+      "key": "├─",
+      "keyColor": "blue"
+    },
+    {
+      "type": "wm",
+      "key": "╰─",
+      "keyColor": "blue"
+    },
+    {
+      "type": "break"
+    },
+
+    // --- Hardware Info (Red) ---
+    {
+      "type": "cpu",
+      "key": "╭─",
+      "keyColor": "red",
+      "bar": true // Enable the progress bar
+    },
+    {
+      "type": "gpu",
+      "key": "├─",
+      "keyColor": "red"
+    },
+    {
+      "type": "memory",
+      "key": "├─",
+      "keyColor": "red",
+      "bar": true // Enable the progress bar
+    },
+    {
+      "type": "display",
+      "key": "╰─",
+      "keyColor": "red",
+      "compactType": "original"
+    },
+    {
+      "type": "break"
+    },
+
+    // --- Theme & Appearance (Yellow) ---
+    {
+      "type": "terminal",
+      "key": "╭─",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "terminalfont",
+      "key": "├─ﯔ",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "theme",
+      "key": "├─",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "icons",
+      "key": "╰─",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "break"
+    },
+
+    // --- Disks & Network (Cyan) ---
+    {
+      "type": "disk",
+      "key": "╭─",
+      "keyColor": "cyan",
+      "showAll": true, // Show all your disks
+      "display": "bar" // Use a bar for disk usage
+    },
+    {
+      "type": "localip",
+      "key": "╰─",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "break"
+    },
+
+    // --- Color Blocks ---
+    "colors"
+  ]
+}

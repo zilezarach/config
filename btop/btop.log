@@ -1,0 +1,190 @@
+
+2022/06/30 (12:53:42) | ===> btop++ v.1.2.3
+2022/06/30 (12:53:42) | ERROR: Failed to get size of terminal!
+
+2024/12/03 (17:11:24) | ===> btop++ v.1.4.0
+2024/12/03 (17:11:24) | WARNING: Intel GPU: Failed to initialize PMU
+
+2024/12/06 (19:03:06) | ===> btop++ v.1.4.0
+2024/12/06 (19:03:06) | WARNING: Intel GPU: Failed to initialize PMU
+
+2024/12/07 (15:05:08) | ===> btop++ v.1.4.0
+2024/12/07 (15:05:08) | WARNING: Intel GPU: Failed to initialize PMU
+
+2024/12/07 (20:35:27) | ===> btop++ v.1.4.0
+2024/12/07 (20:35:27) | WARNING: Intel GPU: Failed to initialize PMU
+
+2024/12/17 (17:34:16) | ===> btop++ v.1.4.0
+2024/12/17 (17:34:16) | WARNING: Intel GPU: Failed to initialize PMU
+
+2024/12/18 (16:24:40) | ===> btop++ v.1.4.0
+2024/12/18 (16:24:40) | WARNING: NVML: Failed to get maximum GPU power draw, defaulting to 225W: Not Supported
+2024/12/18 (16:24:40) | WARNING: NVML: Failed to get maximum GPU temperature, defaulting to 110°C: Not Supported
+2024/12/18 (16:24:40) | WARNING: NVML: Failed to get GPU utilization: Not Supported
+2024/12/18 (16:24:40) | WARNING: NVML: Failed to get PCIe TX throughput: Not Supported
+2024/12/18 (16:24:40) | WARNING: NVML: Failed to get GPU clock speed: Not Supported
+2024/12/18 (16:24:40) | WARNING: NVML: Failed to get VRAM clock speed: Not Supported
+2024/12/18 (16:24:40) | WARNING: NVML: Failed to get GPU power usage: Not Supported
+2024/12/18 (16:24:40) | WARNING: NVML: Failed to get PCIe RX throughput: Not Supported
+2024/12/18 (16:24:40) | WARNING: Intel GPU: Failed to initialize PMU
+
+2024/12/18 (22:35:38) | ===> btop++ v.1.4.0
+2024/12/18 (22:35:38) | WARNING: NVML: Failed to get maximum GPU power draw, defaulting to 225W: Not Supported
+2024/12/18 (22:35:38) | WARNING: NVML: Failed to get maximum GPU temperature, defaulting to 110°C: Not Supported
+2024/12/18 (22:35:38) | WARNING: NVML: Failed to get GPU utilization: Not Supported
+2024/12/18 (22:35:38) | WARNING: NVML: Failed to get GPU clock speed: Not Supported
+2024/12/18 (22:35:38) | WARNING: NVML: Failed to get VRAM clock speed: Not Supported
+2024/12/18 (22:35:38) | WARNING: NVML: Failed to get GPU power usage: Not Supported
+2024/12/18 (22:35:38) | WARNING: NVML: Failed to get PCIe TX throughput: Not Supported
+2024/12/18 (22:35:38) | WARNING: NVML: Failed to get PCIe RX throughput: Not Supported
+2024/12/18 (22:35:38) | WARNING: Intel GPU: Failed to initialize PMU
+
+2024/12/19 (17:03:17) | ===> btop++ v.1.4.0
+2024/12/19 (17:03:17) | WARNING: NVML: Failed to get maximum GPU power draw, defaulting to 225W: Not Supported
+2024/12/19 (17:03:17) | WARNING: NVML: Failed to get maximum GPU temperature, defaulting to 110°C: Not Supported
+2024/12/19 (17:03:17) | WARNING: NVML: Failed to get GPU utilization: Not Supported
+2024/12/19 (17:03:17) | WARNING: NVML: Failed to get GPU clock speed: Not Supported
+2024/12/19 (17:03:17) | WARNING: NVML: Failed to get VRAM clock speed: Not Supported
+2024/12/19 (17:03:17) | WARNING: NVML: Failed to get GPU power usage: Not Supported
+2024/12/19 (17:03:17) | WARNING: NVML: Failed to get PCIe TX throughput: Not Supported
+2024/12/19 (17:03:17) | WARNING: NVML: Failed to get PCIe RX throughput: Not Supported
+2024/12/19 (17:03:17) | WARNING: Intel GPU: Failed to initialize PMU
+
+2024/12/19 (21:58:41) | ===> btop++ v.1.4.0
+2024/12/19 (21:58:41) | WARNING: NVML: Failed to get maximum GPU power draw, defaulting to 225W: Not Supported
+2024/12/19 (21:58:41) | WARNING: NVML: Failed to get maximum GPU temperature, defaulting to 110°C: Not Supported
+2024/12/19 (21:58:41) | WARNING: NVML: Failed to get GPU utilization: Not Supported
+2024/12/19 (21:58:41) | WARNING: NVML: Failed to get GPU clock speed: Not Supported
+2024/12/19 (21:58:41) | WARNING: NVML: Failed to get VRAM clock speed: Not Supported
+2024/12/19 (21:58:41) | WARNING: NVML: Failed to get GPU power usage: Not Supported
+2024/12/19 (21:58:41) | WARNING: NVML: Failed to get PCIe TX throughput: Not Supported
+2024/12/19 (21:58:41) | WARNING: NVML: Failed to get PCIe RX throughput: Not Supported
+2024/12/19 (21:58:41) | WARNING: Intel GPU: Failed to initialize PMU
+
+2024/12/21 (10:33:48) | ===> btop++ v.1.4.0
+2024/12/21 (10:33:48) | WARNING: NVML: Failed to get maximum GPU power draw, defaulting to 225W: Not Supported
+2024/12/21 (10:33:48) | WARNING: NVML: Failed to get maximum GPU temperature, defaulting to 110°C: Not Supported
+2024/12/21 (10:33:48) | WARNING: NVML: Failed to get GPU utilization: Not Supported
+2024/12/21 (10:33:48) | WARNING: NVML: Failed to get GPU clock speed: Not Supported
+2024/12/21 (10:33:48) | WARNING: NVML: Failed to get VRAM clock speed: Not Supported
+2024/12/21 (10:33:48) | WARNING: NVML: Failed to get GPU power usage: Not Supported
+2024/12/21 (10:33:48) | WARNING: NVML: Failed to get PCIe RX throughput: Not Supported
+2024/12/21 (10:33:48) | WARNING: NVML: Failed to get PCIe TX throughput: Not Supported
+2024/12/21 (10:33:48) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/01/16 (19:45:09) | ===> btop++ v.1.4.0
+2025/01/16 (19:45:09) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/01/18 (08:37:42) | ===> btop++ v.1.4.0
+2025/01/18 (08:37:42) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/01/18 (22:48:05) | ===> btop++ v.1.4.0
+2025/01/18 (22:48:05) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/01/26 (02:22:09) | ===> btop++ v.1.4.0
+2025/01/26 (02:22:09) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/01/29 (21:57:17) | ===> btop++ v.1.4.0
+2025/01/29 (21:57:17) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/01/30 (08:40:33) | ===> btop++ v.1.4.0
+2025/01/30 (08:40:33) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/01/30 (10:04:34) | ===> btop++ v.1.4.0
+2025/01/30 (10:04:34) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/01/30 (10:09:42) | ===> btop++ v.1.4.0
+2025/01/30 (10:09:42) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/02/02 (21:54:02) | ===> btop++ v.1.4.0
+2025/02/02 (21:54:02) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/02/02 (21:55:01) | ===> btop++ v.1.4.0
+2025/02/02 (21:55:01) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/02/03 (20:16:08) | ===> btop++ v.1.4.0
+2025/02/03 (20:16:08) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/02/04 (20:33:30) | ===> btop++ v.1.4.0
+2025/02/04 (20:33:30) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/02/16 (19:13:45) | ===> btop++ v.1.4.0
+2025/02/16 (19:13:45) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/02/17 (09:20:20) | ===> btop++ v.1.4.0
+2025/02/17 (09:20:20) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/06 (11:21:52) | ===> btop++ v.1.4.0
+2025/03/06 (11:21:52) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/09 (19:34:11) | ===> btop++ v.1.4.0
+2025/03/09 (19:34:11) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/10 (22:05:29) | ===> btop++ v.1.4.0
+2025/03/10 (22:05:29) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/15 (07:49:11) | ===> btop++ v.1.4.0
+2025/03/15 (07:49:11) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/15 (19:05:14) | ===> btop++ v.1.4.0
+2025/03/15 (19:05:14) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/20 (22:21:12) | ===> btop++ v.1.4.0
+2025/03/20 (22:21:12) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/20 (22:29:10) | ===> btop++ v.1.4.0
+2025/03/20 (22:29:10) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/20 (22:33:10) | ===> btop++ v.1.4.0
+2025/03/20 (22:33:10) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/20 (22:43:15) | ===> btop++ v.1.4.0
+2025/03/20 (22:43:15) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/29 (15:25:09) | ===> btop++ v.1.4.0
+2025/03/29 (15:25:09) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/30 (09:14:14) | ===> btop++ v.1.4.0
+2025/03/30 (09:14:14) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/30 (10:47:26) | ===> btop++ v.1.4.0
+2025/03/30 (10:47:26) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/04/03 (18:20:17) | ===> btop++ v.1.4.0
+2025/04/03 (18:20:17) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/04/12 (09:23:46) | ===> btop++ v.1.4.0
+2025/04/12 (09:23:46) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/04/17 (11:13:56) | ===> btop++ v.1.4.0
+2025/04/17 (11:13:56) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/04/17 (11:38:38) | ===> btop++ v.1.4.0
+2025/04/17 (11:38:38) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/04/17 (11:41:59) | ===> btop++ v.1.4.0
+2025/04/17 (11:41:59) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/04/17 (11:42:48) | ===> btop++ v.1.4.0
+2025/04/17 (11:42:48) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/04/17 (11:44:45) | ===> btop++ v.1.4.0
+2025/04/17 (11:44:45) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/04/17 (11:47:32) | ===> btop++ v.1.4.0
+2025/04/17 (11:47:32) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/04/20 (15:36:37) | ===> btop++ v.1.4.0
+2025/04/20 (15:36:37) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/04/20 (15:42:28) | ===> btop++ v.1.4.0
+2025/04/20 (15:42:28) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/04/21 (22:06:02) | ===> btop++ v.1.4.0
+2025/04/21 (22:06:02) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/04/25 (21:26:39) | ===> btop++ v.1.4.0
+2025/04/25 (21:26:39) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/04/27 (21:45:40) | ===> btop++ v.1.4.0
+2025/04/27 (21:45:40) | WARNING: Intel GPU: Failed to initialize PMU
